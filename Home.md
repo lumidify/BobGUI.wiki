@@ -2,4 +2,4 @@
 
 BobGUI's goal is to be an easy to use GUI library for Pygame. It is currently only a random collection of half-finished widgets, so it cannot be used yet. It is, however, still being developed, so it will eventually be done! If you have any experience in building GUI systems from scratch, you're welcome to give suggestions on how to improve it.
 
-![](wiki/images/logo-lowres.png)
+![](blob/master/images/logo-lowres.png)
